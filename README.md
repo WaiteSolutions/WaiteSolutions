@@ -1,6 +1,10 @@
 ### Waite Solutions
-Performance monitoring for search and AI answer engines.
 
-**Start** — baseline audit · **Spin** — fixes shipped · **Update** — continuous monitoring
+Search intelligence and AI visibility.
 
-[waitesolutions.com](https://waitesolutions.com) · Engagements on request
+We develop and maintain private systems for measuring digital
+presence, monitoring change and informing decisions.
+
+Independent practice. Established 2017.
+
+[waitesolutions.com](https://waitesolutions.com)
