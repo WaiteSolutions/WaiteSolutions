@@ -8,7 +8,6 @@
 
 Search intelligence and AI visibility.
 
-We develop and maintain private systems for measuring digital
-presence, monitoring change and informing decisions.
+We develop and maintain private systems for measuring digital presence, monitoring change and informing decisions.
 
 Independent firm. Established 2017.
