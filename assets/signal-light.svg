@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="128" viewBox="0 0 1000 128" fill="#24292f" font-family="monospace">
+  <title>Signal</title>
+  <defs>
+    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="12" x2="490">
+      <stop stop-color="#24292f" stop-opacity="0"/>
+      <stop offset=".18" stop-color="#24292f" stop-opacity=".78"/>
+      <stop offset=".85" stop-color="#24292f"/>
+      <stop offset="1" stop-color="#24292f" stop-opacity=".32"/>
+    </linearGradient>
+    <path id="wave0" d="M12 44C135 -64 215 124 322 109S458 64 490 64"/>
+    <path id="wave1" d="M12 47.33C135 -53.67 215 125 322 101.5S458 64 490 64"/>
+    <path id="wave2" d="M12 50.67C135 -41.33 215 124 322 94S458 64 490 64"/>
+    <path id="wave3" d="M12 54C135 -27 215 121 322 86.5S458 64 490 64"/>
+    <path id="wave4" d="M12 57.33C135 -10.67 215 116 322 79S458 64 490 64"/>
+    <path id="wave5" d="M12 60.67C135 7.67 215 109 322 71.5S458 64 490 64"/>
+    <path id="wave6" d="M12 64C135 28 215 100 322 64S458 64 490 64"/>
+    <path id="wave7" d="M12 67.33C135 50.33 215 89 322 56.5S458 64 490 64"/>
+    <path id="wave8" d="M12 70.67C135 74.67 215 76 322 49S458 64 490 64"/>
+    <path id="wave9" d="M12 74C135 101 215 61 322 41.5S458 64 490 64"/>
+    <path id="wave10" d="M12 77.33C135 129.33 215 44 322 34S458 64 490 64"/>
+    <path id="wave11" d="M12 80.67C135 159.67 215 25 322 26.5S458 64 490 64"/>
+    <path id="wave12" d="M12 84C135 192 215 4 322 19S458 64 490 64"/>
+  </defs>
+  <g id="waves" fill="url(#fade)" font-size="6.1">
+    <text dy="2" opacity="0.89"><textPath xlink:href="#wave0" textLength="517" lengthAdjust="spacingAndGlyphs">010101110100000101001001010101000100010100100000010100110100111101001100010101010101010001001001010011110100111001010011</textPath></text>
+    <text dy="2" opacity="0.79"><textPath xlink:href="#wave1" textLength="509" lengthAdjust="spacingAndGlyphs">010101110100000101001001010101000100010100100000010100110100111101001100010101010101010001001001010011110100111001010011</textPath></text>
+    <text dy="2" opacity="0.69"><textPath xlink:href="#wave2" textLength="502" lengthAdjust="spacingAndGlyphs">010101110100000101001001010101000100010100100000010100110100111101001100010101010101010001001001010011110100111001010011</textPath></text>
+    <text dy="2" opacity="0.58"><textPath xlink:href="#wave3" textLength="496" lengthAdjust="spacingAndGlyphs">010101110100000101001001010101000100010100100000010100110100111101001100010101010101010001001001010011110100111001010011</textPath></text>
+    <text dy="2" opacity="0.48"><textPath xlink:href="#wave4" textLength="491" lengthAdjust="spacingAndGlyphs">010101110100000101001001010101000100010100100000010100110100111101001100010101010101010001001001010011110100111001010011</textPath></text>
+    <text dy="2" opacity="0.38"><textPath xlink:href="#wave5" textLength="487" lengthAdjust="spacingAndGlyphs">010101110100000101001001010101000100010100100000010100110100111101001100010101010101010001001001010011110100111001010011</textPath></text>
+    <text dy="2" opacity="0.28"><textPath xlink:href="#wave6" textLength="484" lengthAdjust="spacingAndGlyphs">010101110100000101001001010101000100010100100000010100110100111101001100010101010101010001001001010011110100111001010011</textPath></text>
+    <text dy="2" opacity="0.38"><textPath xlink:href="#wave7" textLength="482" lengthAdjust="spacingAndGlyphs">010101110100000101001001010101000100010100100000010100110100111101001100010101010101010001001001010011110100111001010011</textPath></text>
+    <text dy="2" opacity="0.48"><textPath xlink:href="#wave8" textLength="483" lengthAdjust="spacingAndGlyphs">010101110100000101001001010101000100010100100000010100110100111101001100010101010101010001001001010011110100111001010011</textPath></text>
+    <text dy="2" opacity="0.58"><textPath xlink:href="#wave9" textLength="486" lengthAdjust="spacingAndGlyphs">010101110100000101001001010101000100010100100000010100110100111101001100010101010101010001001001010011110100111001010011</textPath></text>
+    <text dy="2" opacity="0.69"><textPath xlink:href="#wave10" textLength="493" lengthAdjust="spacingAndGlyphs">010101110100000101001001010101000100010100100000010100110100111101001100010101010101010001001001010011110100111001010011</textPath></text>
+    <text dy="2" opacity="0.79"><textPath xlink:href="#wave11" textLength="503" lengthAdjust="spacingAndGlyphs">010101110100000101001001010101000100010100100000010100110100111101001100010101010101010001001001010011110100111001010011</textPath></text>
+    <text dy="2" opacity="0.89"><textPath xlink:href="#wave12" textLength="517" lengthAdjust="spacingAndGlyphs">010101110100000101001001010101000100010100100000010100110100111101001100010101010101010001001001010011110100111001010011</textPath></text>
+  </g>
+  <use xlink:href="#waves" transform="rotate(180 500 64)"/>
+  <path d="M500 48Q500 64 518 64Q500 64 500 80Q500 64 482 64Q500 64 500 48Z"/>
+</svg>

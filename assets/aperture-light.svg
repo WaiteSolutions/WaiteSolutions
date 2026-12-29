@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="210" viewBox="0 0 1000 210" fill="#24292f" font-family="monospace">
+  <title>Aperture</title>
+  <defs>
+    <path id="ring0" d="M500 35a70 70 0 1 1 0 140a70 70 0 1 1 0 -140"/>
+    <path id="ring1" d="M500 46a59 59 0 1 1 0 118a59 59 0 1 1 0 -118"/>
+    <path id="ring2" d="M500 56a49 49 0 1 1 0 98a49 49 0 1 1 0 -98"/>
+    <path id="ring3" d="M500 65a40 40 0 1 1 0 80a40 40 0 1 1 0 -80"/>
+    <path id="ring4" d="M500 73a32 32 0 1 1 0 64a32 32 0 1 1 0 -64"/>
+    <path id="ring5" d="M500 81a24 24 0 1 1 0 48a24 24 0 1 1 0 -48"/>
+    <path id="ring6" d="M500 88a17 17 0 1 1 0 34a17 17 0 1 1 0 -34"/>
+  </defs>
+  <g stroke="#24292f" stroke-width="1.2" fill="none">
+    <g opacity=".58">
+      <circle cx="455" cy="105" r="94"/>
+      <circle cx="545" cy="105" r="94"/>
+    </g>
+    <path stroke-width="1.5" d="M361 105Q500 -72 639 105Q500 282 361 105Z"/>
+    <path opacity=".75" d="M20 105H110M280 105H361M639 105H720M890 105H980"/>
+  </g>
+  <g text-anchor="middle" font-size="12" letter-spacing="1.35" xml:space="preserve">
+    <text x="195" y="109">01010111  01010011</text>
+    <text x="805" y="109">00000111  11100001</text>
+  </g>
+  <text font-size="10" opacity="1"><textPath xlink:href="#ring0" textLength="439.82" lengthAdjust="spacingAndGlyphs">01010111010000010100100101010100010001010101011101000001010010010101010001000101</textPath></text>
+  <text font-size="9" opacity="0.9"><textPath xlink:href="#ring1" textLength="370.71" lengthAdjust="spacingAndGlyphs">01010111010000010100100101010100010001010101011101000001010010010101010001000101</textPath></text>
+  <text font-size="8.5" opacity="0.86"><textPath xlink:href="#ring2" textLength="307.88" lengthAdjust="spacingAndGlyphs">0101011101000001010010010101010001000101</textPath></text>
+  <text font-size="7.6" opacity="0.8"><textPath xlink:href="#ring3" textLength="251.33" lengthAdjust="spacingAndGlyphs">0101011101000001010010010101010001000101</textPath></text>
+  <text font-size="6.8" opacity="0.72"><textPath xlink:href="#ring4" textLength="201.06" lengthAdjust="spacingAndGlyphs">0101011101000001010010010101010001000101</textPath></text>
+  <text font-size="5.2" opacity="0.62"><textPath xlink:href="#ring5" textLength="150.80" lengthAdjust="spacingAndGlyphs">0101011101000001010010010101010001000101</textPath></text>
+  <text font-size="3.8" opacity="0.55"><textPath xlink:href="#ring6" textLength="106.81" lengthAdjust="spacingAndGlyphs">0101011101000001010010010101010001000101</textPath></text>
+  <circle cx="500" cy="105" r="2.2"/>
+</svg>
