@@ -11,4 +11,4 @@ Search intelligence and AI visibility.
 We develop and maintain private systems for measuring digital
 presence, monitoring change and informing decisions.
 
-Independent practice. Established 2017.
+Independent firm. Established 2017.
